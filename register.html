@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amai Hotel | Regjistrohu</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">amai <span>HOTEL</span></a>
+    <nav class="site-nav" aria-label="Navigimi kryesor">
+      <a href="index.html">Ballina</a>
+      <a href="rooms.html">Dhomat</a>
+      <a href="reservations.html">Rezervimet</a>
+      <a href="login.html">Hyr</a>
+      <a href="register.html" aria-current="page">Regjistrohu</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="section auth-section">
+      <h1>Krijo llogari</h1>
+      <form class="form-card" data-demo-form>
+        <label for="register-name">Emri dhe mbiemri</label>
+        <input id="register-name" name="name" type="text" required>
+
+        <label for="register-email">Email</label>
+        <input id="register-email" name="email" type="email" required>
+
+        <label for="register-password">Fjalëkalimi</label>
+        <div class="password-row">
+          <input id="register-password" name="password" type="password"
+                 minlength="6" required>
+          <button type="button" class="secondary-button"
+                  data-password-toggle="register-password">Shfaq</button>
+        </div>
+
+        <label for="register-role">Lloji i llogarisë</label>
+        <select id="register-role" name="role" required>
+          <option value="">Zgjidh një opsion</option>
+          <option value="guest">Mysafir</option>
+          <option value="staff">Staf i hotelit</option>
+        </select>
+
+        <fieldset>
+          <legend>Si dëshiron të kontaktohesh?</legend>
+          <label class="radio-label">
+            <input type="radio" name="contact" value="email" required> Email
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="contact" value="phone"> Telefon
+          </label>
+        </fieldset>
+
+        <label class="checkbox-label">
+          <input type="checkbox" name="terms" required>
+          Pajtohem me kushtet e përdorimit.
+        </label>
+
+        <button type="submit">Regjistrohu</button>
+        <p class="form-message" aria-live="polite"></p>
+        <p>Ke llogari? <a href="login.html">Hyr këtu</a></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Amai Hotel</p>
+  </footer>
+</body>
+</html>
