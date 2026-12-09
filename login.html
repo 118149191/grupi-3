@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amai Hotel | Hyr</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">amai <span>HOTEL</span></a>
+    <nav class="site-nav" aria-label="Navigimi kryesor">
+      <a href="index.html">Ballina</a>
+      <a href="rooms.html">Dhomat</a>
+      <a href="reservations.html">Rezervimet</a>
+      <a href="login.html" aria-current="page">Hyr</a>
+      <a href="register.html">Regjistrohu</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="section auth-section">
+      <h1>Hyr në llogari</h1>
+      <form class="form-card" data-demo-form>
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" required>
+
+        <label for="login-password">Fjalëkalimi</label>
+        <div class="password-row">
+          <input id="login-password" name="password" type="password" required>
+          <button type="button" class="secondary-button"
+                  data-password-toggle="login-password">Shfaq</button>
+        </div>
+
+        <button type="submit">Hyr</button>
+        <p class="form-message" aria-live="polite"></p>
+        <p>Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Amai Hotel</p>
+  </footer>
+</body>
+</html>
